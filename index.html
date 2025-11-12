@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Days Britos - Inicio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Days Britos - Sitio Web Personal</h1>
+            <nav class="nav-buttons">
+                <a href="index.html" class="nav-btn btn-home">Inicio</a>
+                <a href="perfil.html" class="nav-btn btn-profile">Perfil</a>
+                <a href="galeria.html" class="nav-btn btn-gallery">Galería</a>
+                <a href="blog.html" class="nav-btn btn-blog">Blog</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="welcome-section">
+                <h2>¡Bienvenido a Mi Sitio Web!</h2>
+                <div class="welcome-message">
+                    <p>Hola, soy <strong>Days Britos</strong>. Bienvenido/a a mi espacio personal en la web.</p>
+                </div>
+                
+                <div class="content-description">
+                    <h3>¿Qué encontrarás aquí?</h3>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-user"></i>
+                            <h4>Perfil Profesional</h4>
+                            <p>Mi biografía, trayectoria académica y experiencia profesional</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-images"></i>
+                            <h4>Galería</h4>
+                            <p>Mis fotografías favoritas con efectos interactivos sorprendentes</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-blog"></i>
+                            <h4>Blog Personal</h4>
+                            <p>Mis intereses, gustos y pasiones en diferentes áreas</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Demostraciones CSS -->
+            <section class="css-demos">
+                <h2>Demostraciones de Animaciones CSS</h2>
+                <p class="demo-subtitle">Efectos interactivos implementados con CSS puro</p>
+                
+                <div class="demos-grid">
+                    <!-- 1. Botón Cambiante -->
+                    <div class="demo-item">
+                        <h4><i class="fas fa-magic"></i> Botón Cambiante</h4>
+                        <button class="changing-button" id="changeButton">Haz clic para cambiar</button>
+                        <p class="demo-description">Cambia de color y tamaño gradualmente</p>
+                    </div>
+                    
+                    <!-- 2. Animación de Ciclo de Colores -->
+                    <div class="demo-item">
+                        <h4><i class="fas fa-palette"></i> Ciclo de Colores</h4>
+                        <div class="color-cycle-box"></div>
+                        <p class="demo-description">Transición entre 3 colores diferentes</p>
+                    </div>
+                    
+                    <!-- 3. Texto Rotativo -->
+                    <div class="demo-item">
+                        <h4><i class="fas fa-sync-alt"></i> Texto Rotativo</h4>
+                        <div class="rotating-text">Days Britos</div>
+                        <p class="demo-description">Rotación continua 360 grados</p>
+                    </div>
+                    
+                    <!-- 4. Cambio de Tamaño con Hover -->
+                    <div class="demo-item">
+                        <h4><i class="fas fa-expand-alt"></i> Efecto Hover</h4>
+                        <div class="hover-box">
+                            <span>Pasa el mouse</span>
+                        </div>
+                        <p class="demo-description">Aumenta de tamaño al pasar el cursor</p>
+                    </div>
+                    
+                    <!-- 5. Velocidad de Animación Variable -->
+                    <div class="demo-item">
+                        <h4><i class="fas fa-tachometer-alt"></i> Velocidad Variable</h4>
+                        <div class="variable-speed-text">¡Bienvenidos!</div>
+                        <p class="demo-description">Movimiento con velocidad cambiante</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; <span id="currentYear"></span> - Days Britos - Todos los derechos reservados</p>
+            <p class="footer-date">Última actualización: <span id="currentDate"></span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
